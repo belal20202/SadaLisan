@@ -1,0 +1,4 @@
+<resources>
+    <color name="splash_bg">#0F1A1E</color>
+    <bool name="light_bars">false</bool>
+</resources>

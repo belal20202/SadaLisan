@@ -1,0 +1,5 @@
+<resources>
+    <color name="splash_bg">#F5F8F7</color>
+    <color name="ic_launcher_background">#3F7571</color>
+    <bool name="light_bars">true</bool>
+</resources>
